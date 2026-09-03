@@ -1,0 +1,26 @@
+/home/magrawal/.myenvs/py312_macefield/lib/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+/home/magrawal/Software/downloads_github/mace-field/mace/calculators/mace.py:209: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+[W903 02:21:54.450118608 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 157286400 bytes (free: 102105088, total: 8161984512).
+[W903 02:24:00.607445294 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 182452224 bytes (free: 72744960, total: 8161984512).
+[W903 02:27:55.377507143 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 308281344 bytes (free: 142475264, total: 8161984512).
+[W903 02:27:55.545517073 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 308281344 bytes (free: 161349632, total: 8161984512).
+[W903 02:27:55.626007940 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 308281344 bytes (free: 163446784, total: 8161984512).
+/home/magrawal/Software/downloads_github/mace-field/mace/calculators/mace.py:209: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+[W903 02:29:58.877618726 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 222298112 bytes (free: 227409920, total: 8161984512).
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+...processed 500 frames (0 failures)
+...processed 1000 frames (0 failures)
+...processed 1500 frames (0 failures)
+...processed 2000 frames (0 failures)
+...processed 2500 frames (0 failures)
+[frame 2800] CUDA OOM; building a CPU fallback calculator...
+...processed 3000 frames (0 failures)
+...processed 3500 frames (0 failures)
+...processed 4000 frames (0 failures)
+...processed 4500 frames (0 failures)
+...processed 5000 frames (0 failures)
+Done. Input frames visited: 5274, Success: 5274, Failures: 0.
+Output: MP-Dielectrics-filtered-predicted.xyz
